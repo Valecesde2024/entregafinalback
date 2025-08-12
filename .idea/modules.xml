@@ -2,7 +2,8 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
-      <module fileurl="file://$PROJECT_DIR$/.idea/RegistroEIngreso.iml" filepath="$PROJECT_DIR$/.idea/RegistroEIngreso.iml" />
+      <module fileurl="file://$PROJECT_DIR$/RegistroEIngreso/RegistroEIngreso.iml" filepath="$PROJECT_DIR$/RegistroEIngreso/RegistroEIngreso.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/entregafinalback.iml" filepath="$PROJECT_DIR$/.idea/entregafinalback.iml" />
     </modules>
   </component>
 </project>
